@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+applications/
+profile/real/
+*.log
+.DS_Store

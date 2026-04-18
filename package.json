@@ -1,0 +1,30 @@
+{
+  "name": "offerloop",
+  "version": "0.1.0",
+  "description": "Agentic job application pipeline — scrapes a posting, tailors a resume, writes a cover letter, and drops the whole pack to disk.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "offerloop": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prep": "tsx src/cli.ts prep",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "nanoid": "^5.0.0",
+    "openai": "^4.0.0",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
